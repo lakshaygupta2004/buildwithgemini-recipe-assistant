@@ -1,0 +1,5 @@
+{
+  "corpus_name": "projects/qwiklabs-gcp-02-38edf2234fc1/locations/us-west1/ragCorpora/6917529027641081856",
+  "location": "us-west1",
+  "gcs_path": "gs://recipe-assistant-media-qwiklabs-gcp-02-38edf2234fc1/rag/pg49513.txt"
+}
