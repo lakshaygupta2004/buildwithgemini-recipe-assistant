@@ -223,3 +223,10 @@ application_default_credentials.json
 service-account*.json
 # Keep the demo GIF (README embeds it); ignore the large raw recording.
 *.webm
+
+# Local environment variants and private key formats
+.env.*
+!.env.example
+*.key
+*.p12
+*.pfx
